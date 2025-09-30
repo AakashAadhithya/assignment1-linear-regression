@@ -21,7 +21,7 @@ def unscale_theta(theta, scaler):
     theta_raw[0] = theta[0] - np.sum((means / scales) * theta[1:])
 
     return theta_raw
-def qn(X, y,x_val,y_val, lr=0.05, iterations=100, m=10):
+def qn(X, y,x_val,y_val, lr=0.05, iterations=1000, m=10):
     n, d = X.shape
     X = X.copy()
     X.insert(0, 'ones', 1) 
@@ -92,4 +92,5 @@ def qn(X, y,x_val,y_val, lr=0.05, iterations=100, m=10):
 
     vldf = pd.DataFrame(vl, columns=['validation loss'])
     tldf = pd.DataFrame(tl, columns=['loss'])
+
     return theta_raw, vldf, tldf
