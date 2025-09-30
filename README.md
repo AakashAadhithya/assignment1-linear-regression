@@ -53,7 +53,7 @@ Your notebook must:
 
 ## 🧾 Authors
 
-**<Name, Roll No.>**, IIT Madras (2025–26)
+**<Aakash, DA24B028>**, IIT Madras (2025–26)
 
 
 ## Best Practices:
