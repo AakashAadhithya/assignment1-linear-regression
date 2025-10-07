@@ -20,7 +20,12 @@ This repository is the **starter** for your Assignment-1 submission in GitHub Cl
 
 ## 📁 Repository Structure
 
-* Describe your repository structure here. Explain about overall code organization.
+1. ML_lab_assignment_1.pdf is my report which contains my observations and comparisions of models
+2. diamonds_combined.csv is data set used for training and testing
+3. qn._LBFGS.py contains function implemented using higher order method
+4. svrg.py contains function implemented using first order method
+5. sgd.py contains function implemented using stochastic gradient descent method
+6. pipeline.py : when you run this file it will compare three methods using the above data set and print metrics
 
 ---
 
