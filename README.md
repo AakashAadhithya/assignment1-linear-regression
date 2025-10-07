@@ -31,9 +31,15 @@ This repository is the **starter** for your Assignment-1 submission in GitHub Cl
 
 ## 📦 Installation & Dependencies
 
-* Mention all the related instructions for installation of related packages for running your code here.
-
----
+1.import pandas as pd
+2.import numpy as np
+3.import matplotlib.pyplot as plt
+4.import time
+5.from sklearn.linear_model import LinearRegression
+6.from sklearn.model_selection import train_test_split
+7.from sklearn.metrics import mean_squared_error
+8.from sklearn.preprocessing import StandardScaler
+9.from sklearn.metrics import r2_score
 
 ## ▶️ Running the Code
 
